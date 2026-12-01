@@ -8,7 +8,7 @@
 #
 #   docker run --rm -p 5094:5094 -p 5094:5094/udp -p 127.0.0.1:5095:5095 ghcr.io/steitec/hart-sim
 #   docker run --rm -p 5094:5094 -v ./bench.yaml:/bench/bench.yaml ghcr.io/steitec/hart-sim
-FROM python:3.13-slim
+FROM python:3.15-slim
 LABEL org.opencontainers.image.source=https://github.com/steitec/hart-sim \
       org.opencontainers.image.description="Simulated HART field devices speaking HART-IP, with fault injection" \
       org.opencontainers.image.licenses=MIT
